@@ -1,0 +1,26 @@
+[
+    {
+        "name": "Learn Python",
+        "completed": true
+    },
+    {
+        "name": "Build a Web App",
+        "completed": false
+    },
+    {
+        "name": "writing assignments",
+        "completed": false
+    },
+    {
+        "name": "go on walk",
+        "completed": true
+    },
+    {
+        "name": "spend time on skincare",
+        "completed": true
+    },
+    {
+        "name": "papas birthday",
+        "completed": true
+    }
+]
